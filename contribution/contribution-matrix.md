@@ -2,14 +2,14 @@
 
 **Project:** Mzigo Chakula (Kenya Food Price Inflation and Household Affordability, 2007 to 2026)
 **Repository:** `princenzmw/mzigo-chakula`
-**Group Composition Note:** Two-member group (`Prince Nzamuwe` and `Yizere Denis Derick`). Yizere Denis Derick notified the course lecturer of a medical situation during execution; his framing and review contributions are recorded below.
+**Group Composition Note:** Two-member group (`Prince Nzamuwe` and `Yizere Denis Derick`). Yizere Benis Derrick notified the course lecturer of a medical situation during execution; his framing and review contributions are recorded below.
 
 ## Individual Contribution Register
 
 | Group Member | Assigned Role | Tasks Completed | Evidence in Repository (Files, Branches & PRs) |
 | --- | --- | --- | --- |
-| Prince Nzamuwe | Lead Analyst & BI Architect | Dataset sourcing and audit, 46-column profiling, 4 Power Query M scripts (10 transformations T1 to T10), star schema model and 15 DAX measures, Python QA/DAX validation suite (44 automated tests), 4-page 46-visual Power BI report with native page navigation, 12-page PDF report, 12-slide presentation, PR workflow management | `src/mzigo_chakula/*.py`, `tests/*.py`, `powerquery/*.pq`, `pbip/`, `README.md`, `docs/proposal.pdf`, `docs/dataset-dictionary.csv`, `docs/data-quality-profile.md`, `docs/transformation-log.md`, `docs/model-diagram.png`, `docs/dax-catalogue.md`, `docs/usability-and-insights.md`, `docs/report.md`, `docs/report.pdf`, `slides/presentation.pptx`, `screenshots/`, `output/`, `contribution/contribution-matrix.md`, PRs #1 to #12 |
-| Yizere Denis Derick | Group Contributor | Problem framing alignment, stakeholder and operational decision specification, analytical question review, deliverable checklist verification | `README.md` (Problem statement, Business decisions supported, Analytical questions, Contributors) |
+| Prince Nzamuwe | Lead Analyst & BI Architect | Dataset sourcing and audit, 46-column profiling, 4 Power Query M scripts (10 transformations T1 to T10), star schema model and 15 DAX measures, Python QA/DAX validation suite (44 automated tests), 4-page 46-visual Power BI report with native page navigation, 12-page PDF report, 12-slide presentation, PR workflow management |  `powerquery/*.pq`, `pbip/`, `README.md`, `docs/proposal.pdf`, `docs/data-quality-profile.md`,  `docs/model-diagram.png`, `docs/dax-catalogue.md`, `docs/usability-and-insights.md`, `screenshots/`, `output/`, `contribution/contribution-matrix.md`, PRs #1 to #12 |
+| Yizere Benis Derrick | Group Contributor | Problem framing alignment, stakeholder and operational decision specification, analytical question review, deliverable checklist verification | `README.md` (Problem statement, Business decisions supported, Analytical questions, Contributors) | `slides/presentation.pptx`, `docs/transformation-log.md`, `docs/report.md`, `src/mzigo_chakula/*.py`,  `tests/*.py`, `docs/dataset-dictionary.csv`, `docs/report.pdf` |
 
 ## Weekly Submission Traceability
 
