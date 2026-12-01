@@ -320,12 +320,12 @@ mzigo-chakula/
 
 ## Contributors
 
-Two-member group (`Prince Nzamuwe` and `Yizere Denis Derick`). Yizere Denis Derick notified the course lecturer of a medical situation during execution; his contributions are documented below and in [contribution/contribution-matrix.md](contribution/contribution-matrix.md).
+Two-member group (`Prince Nzamuwe` and `Yizere Benis Derrick`). Yizere Benis Derrick and in [contribution/contribution-matrix.md](contribution/contribution-matrix.md).
 
 | Member | Role | Key Contributions |
 | --- | --- | --- |
-| Prince Nzamuwe | Lead Analyst & BI Architect | Dataset audit, 4 Power Query M scripts, star schema model, 15 DAX measures, Python test suite, 4-page 46-visual Power BI report, 12-page PDF report, 12-slide presentation |
-| Yizere Denis Derick | Group Contributor | Problem framing alignment, stakeholder and operational decision specification, analytical question review, deliverable checklist verification |
+| Prince Nzamuwe | Lead Analyst & BI Architect, 4 Power Query M scripts, star schema model, 15 DAX measures, Python test suite, 4-page 46-visual Power BI report, 12-slide presentation |
+| Yizere Benis Derrick | Dataset audit | Problem framing alignment, stakeholder and operational decision specification, analytical question review, 12-page PDF report, deliverable checklist verification |
 
 ## References
 
